@@ -1,0 +1,9 @@
+{
+  "keys": ["portrait.png", "room.png"],
+  "prompt": "Frame @IMAGE_1 in @IMAGE_2. Keep the watch visible.",
+  "locks": {"watch": "right", "coat": "wet"},
+  "shots": [
+    {"id": "01", "observed": {"watch": "right", "coat": "wet"}},
+    {"id": "02", "changes": {"coat": "removed"}, "observed": {"watch": "right", "coat": "removed"}}
+  ]
+}
